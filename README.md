@@ -3,6 +3,8 @@
 
 No ready-made dataset was available for this study, so the data were curated by hand from the FY 2023-24 annual reports and investor pages of the firms listed below.
 
+The dataset is present in the folder "content".
+
 | # | Company | Annual report / source |
 |---|---------|------------------------|
 | 1 | Tata Consultancy Services | [Link](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2023-24/ar/annual-report-2023-2024.pdf) |
